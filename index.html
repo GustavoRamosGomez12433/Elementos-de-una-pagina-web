@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elementos importantes de un sitio web</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f4fa;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #253c85, #7655b8);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 34px;
+}
+
+nav {
+    background-color: #182c65;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd66b;
+}
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 950px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+h2 {
+    color: #344c9b;
+}
+
+.elemento {
+    background-color: #f1f3ff;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #7655b8;
+    border-radius: 7px;
+}
+
+button {
+    background-color: #344c9b;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7655b8;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #182c65;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Elementos importantes de un sitio web</h1>
+    <p>Conoce las partes que hacen funcionar una página web</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#elementos">Elementos</a>
+    <a href="#importancia">Importancia</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+    <h2>Bienvenidos</h2>
+    <p>
+    Un sitio web es un conjunto de páginas digitales que se encuentran
+    en Internet y permiten compartir información, ofrecer servicios,
+    mostrar productos y comunicarse con otras personas.
+    </p>
+    <p>
+    Para que un sitio web sea fácil de utilizar, necesita diferentes
+    elementos que organicen su contenido y mejoren la experiencia
+    de los visitantes.
+    </p>
+</section>
+
+<section id="elementos">
+    <h2>Principales elementos de un sitio web</h2>
+
+    <div class="elemento">
+        <h3>1. Encabezado</h3>
+        <p>Es la parte superior de una página web. Generalmente contiene
+        el nombre, logotipo y presentación del sitio.</p>
+    </div>
+
+    <div class="elemento">
+        <h3>2. Menú de navegación</h3>
+        <p>Permite acceder fácilmente a las diferentes secciones de
+        una página web mediante enlaces.</p>
+    </div>
+
+    <div class="elemento">
+        <h3>3. Página de inicio</h3>
+        <p>Es la primera sección que normalmente encuentra el visitante.
+        Presenta el propósito y contenido principal del sitio.</p>
+    </div>
+
+    <div class="elemento">
+        <h3>4. Contenido principal</h3>
+        <p>Es la información más importante de la página, como textos,
+        artículos, noticias, productos o servicios.</p>
+    </div>
+
+    <div class="elemento">
+        <h3>5. Imágenes y elementos multimedia</h3>
+        <p>Incluyen fotografías, ilustraciones, videos y audios que
+        ayudan a comprender mejor la información.</p>
+    </div>
+
+    <div class="elemento">
+        <h3>6. Enlaces</h3>
+        <p>Son elementos que permiten visitar otras páginas o acceder
+        a diferentes apartados del mismo sitio web.</p>
+    </div>
+
+    <div class="elemento">
+        <h3>7. Botones</h3>
+        <p>Permiten realizar acciones como enviar información,
+        registrarse, comprar o consultar más detalles.</p>
+    </div>
+
+    <div class="elemento">
+        <h3>8. Formularios</h3>
+        <p>Sirven para recopilar información de los usuarios,
+        por ejemplo, nombres, correos y comentarios.</p>
+    </div>
+
+    <div class="elemento">
+        <h3>9. Pie de página</h3>
+        <p>Se encuentra al final del sitio. Puede incluir datos de
+        contacto, redes sociales, derechos de autor y enlaces útiles.</p>
+    </div>
+
+    <div class="elemento">
+        <h3>10. Diseño adaptable</h3>
+        <p>Permite que la página se visualice correctamente en
+        computadoras, tabletas y teléfonos celulares.</p>
+    </div>
+</section>
+
+<section id="importancia">
+    <h2>¿Por qué son importantes estos elementos?</h2>
+    <p>
+    Los elementos de un sitio web permiten organizar la información,
+    facilitar la navegación y ofrecer una experiencia agradable
+    a los visitantes.
+    </p>
+    <p>
+    Una página bien diseñada transmite confianza, facilita la
+    comunicación y ayuda a que los usuarios encuentren lo que buscan.
+    </p>
+</section>
+
+<section id="contacto">
+    <h2>Formulario de contacto</h2>
+    <p>Este es un ejemplo de formulario para una página web.</p>
+
+    <form onsubmit="alert('Este es un formulario de demostración.'); return false;">
+        <label>Nombre:</label>
+        <input type="text" placeholder="Escribe tu nombre" required>
+
+        <label>Correo electrónico:</label>
+        <input type="email" placeholder="Escribe tu correo" required>
+
+        <label>Comentario:</label>
+        <textarea placeholder="Escribe tu comentario"></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>Elementos importantes de un sitio web</p>
+    <p>Proyecto informativo | 2026</p>
+    <p>Todos los derechos reservados</p>
+    <p>Elaborado por: Gustavo Ramos Gómez</p>
+</footer>
+
+</body>
+</html>
